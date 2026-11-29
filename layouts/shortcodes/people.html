@@ -1,0 +1,32 @@
+{{- /*
+  Renders a group of people from data/people.yaml as a two-column card grid.
+  Usage: {{< people >}} (members) or {{< people group="alumni" >}}
+  Styles: .people-grid / .person in static/css/custom.css
+*/ -}}
+{{- $group := .Get "group" | default "members" -}}
+{{- with index site.Data.people $group }}
+<div class="people-grid">
+{{- range . }}
+  <div class="person" id="{{ .name | anchorize }}">
+    <img class="person-photo" src="{{ .photo | default "images/people/no-profile-pic.png" }}" alt="{{ .name }}">
+    <div class="person-info">
+      <h5>{{ .name }}</h5>
+      <p class="person-role">{{ .role }}</p>
+      {{- if or .website .email }}
+      <p class="person-links">
+        {{- with .website }}<a href="{{ . }}">website</a>{{ end }}
+        {{- if and .website .email }} · {{ end }}
+        {{- with .email }}<a href="mailto:{{ . }}">email</a>{{ end -}}
+      </p>
+      {{- end }}
+      {{- with .bio }}
+      <p class="person-bio">{{ . | markdownify }}</p>
+      {{- end }}
+      {{- with .keywords }}
+      <p class="person-keywords">{{ range . }}<code>{{ . }}</code> {{ end }}</p>
+      {{- end }}
+    </div>
+  </div>
+{{- end }}
+</div>
+{{- end }}

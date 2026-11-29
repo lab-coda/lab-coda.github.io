@@ -155,3 +155,80 @@ h1, h2, h3, h4, h5, h6 { letter-spacing: -0.01em; }
 code, tt, pre {
     font-family: "Fira Code", monospace;
 }
+/*----------------------------
+    People grid (layouts/shortcodes/people.html)
+  ---------------------------*/
+.people-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2.5rem 2rem;
+    margin: 2rem 0 5rem;
+}
+
+.person {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+/* .people-grid prefix needed to beat the theme's `.post-content img { margin: 0 auto }` */
+.people-grid .person-photo {
+    width: 120px;
+    height: 120px;
+    margin: 0;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.person-info {
+    font-size: 90%;
+    /* unitless: the theme's body line-height is 1.6em, which inherits as a fixed length */
+    line-height: 1.45;
+}
+
+.person-info p {
+    margin: 0;
+}
+
+/* Header group: name, role, links sit tight together */
+.person-info h5 {
+    margin: 0;
+    font-weight: 700;
+}
+
+.person-role {
+    font-weight: 600;
+    opacity: 0.75;
+}
+
+.person-links {
+    font-size: 0.9em;
+}
+
+/* Body group: separated from the header by a larger gap */
+.person-bio {
+    margin-top: 0.75rem !important;
+}
+
+.person-keywords {
+    margin-top: 0.6rem !important;
+    line-height: 2;
+}
+
+/* Keywords as light outline tags rather than the theme's dark code blocks */
+.person-keywords code {
+    background: transparent;
+    color: inherit;
+    border: 1px solid currentColor;
+    border-radius: 999px;
+    padding: 1px 8px;
+    font-size: 0.75em;
+    opacity: 0.75;
+    white-space: nowrap;
+}
+
+@media print, screen and (max-width: 580px) {
+    .people-grid {
+        grid-template-columns: 1fr;
+    }
+}

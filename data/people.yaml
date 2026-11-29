@@ -1,0 +1,20 @@
+# Lab members, rendered by the {{< people >}} shortcode in content/homepage/people.md.
+# Put headshots in static/images/people/ (fallback: no-profile-pic.png).
+# Optional fields: website, email, bio, keywords, photo.
+
+members:
+  - name: Hao-Ting Wang, PhD
+    role: Principal investigator
+    website: https://wanghaoting.com/
+    email: haoting.wang@ubc.ca
+    bio: Assistant Professor in Data Science.
+    keywords: [fMRI, transdiagnostic, phenotyping, experience sampling]
+    photo: images/people/no-profile-pic.png
+
+  - name: Mr Penguin
+    role: Lab manager
+    bio: Looking forward to retiring from the current position and exploring the career of a mascot.
+    keywords: [fish, pwhl, penguining]
+    photo: images/people/mr-penguin.png
+
+alumni: []

@@ -2,8 +2,6 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-Claude should only be used to debug code, check typos and never directly edit the code. 
-
 For files under `content/` and `hugo.toml`, editing typos is permitted but do not generate text.
 
 ## Local development

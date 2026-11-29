@@ -48,14 +48,14 @@ The PI will support the applicant for the application.
 
 - Experience training or fine-tuning deep learning models (e.g., PyTorch), ideally on GPU clusters
 - Experience with naturalistic or movie-watching fMRI, or with brain encoding/decoding models
-- Experience with large open datasets (e.g., HBN, reproducuble brain charts) or clinical and phenotypic data in mental health research
+- Experience with large open datasets (e.g., HBN, reproducible brain charts) or clinical and phenotypic data in mental health research
 - Experience with high-performance computing (HPC) systems
 - Contributions to open-source software and familiarity with BIDS and the FAIR principles
 - Experience mentoring or supervising students
 
 ### Application procedure
 
-Application link: __TBA__
+Application link: __TBA__. The link will be posted here before review begins on January 18th 2027.
 
 An application package should include: 
 
@@ -67,4 +67,4 @@ An application package should include:
 Review of applications will be on a rolling basis and continue until the position is filled. 
 The first round of review will begin on January 18th 2027.
 
-If you have any questions, please send to haoting.wang@ubc.ca with title "Posdtoctoral Research Fellow - UBC AI and Health Network program". 
+If you have any questions, please send to haoting.wang@ubc.ca with title "Postdoctoral Research Fellow - UBC AI and Health Network program". 
