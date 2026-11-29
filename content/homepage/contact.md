@@ -1,6 +1,6 @@
 ---
 title: "Contact"
-weight: 7
+weight: 6
 header_menu: false
 ---
 
