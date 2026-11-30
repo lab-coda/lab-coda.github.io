@@ -6,7 +6,7 @@
 
 #### Work term start date
 
-A date that's mutually agreed upon before April 1, 2027, no later than June 30, 2027.
+A date that's mutually agreed upon, ideally before April 1, 2027.
 
 #### Salary
 
@@ -55,16 +55,17 @@ The PI will support the applicant for the application.
 
 ### Application procedure
 
-Application link: __TBA__. The link will be posted here before review begins on January 18th 2027.
+Application link: __TBA__. The link will be posted here before review begins on January 1st 2027.
 
 An application package should include: 
 
 - A cover letter outlining the applicant's research interests and career goals; 
 - A detailed CV; 
 - A link to a GitHub profile or code sample;
-- Contact information for 3 referees 
+- Contact information for 3 referees
 
-Review of applications will be on a rolling basis and continue until the position is filled. 
-The first round of review will begin on January 18th 2027.
+- 
+Applications must be submitted by December 31, 2026. Applications will be reviewed on a rolling basis until the position is filled. 
+The anticipated start date will be mutually agreed upon with the successful candidate and is expected to be no later than April 1, 2027.
 
 If you have any questions, please send to haoting.wang@ubc.ca with title "Postdoctoral Research Fellow - UBC AI and Health Network program". 
