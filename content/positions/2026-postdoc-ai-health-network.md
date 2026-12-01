@@ -23,8 +23,8 @@ The Postdoctoral Research Fellow will play a central role in a project that adap
 We seek candidates with expertise in cognitive neuroscience, computational modelling, machine learning (including deep learning), and large-scale computation. 
 Experience with open neuroscience practices and standards such as BIDS and the FAIR principles is expected. 
 
-The candidate should have completed their PhD within the past 3 years, as they are expected to apply for a Tri-council postdoctoral fellowship if they wish to continue working in the lab. 
-The PI will support the applicant for the application.  
+The candidate should have completed their PhD within the past 3 years, as they are expected to apply for a Tri-Council postdoctoral fellowship if they wish to continue working in the lab. 
+The PI will support the applicant with the application.  
 
 ### Responsibilities
 
@@ -64,7 +64,6 @@ An application package should include:
 - A link to a GitHub profile or code sample;
 - Contact information for 3 referees
 
-- 
 Applications must be submitted by December 31, 2026. Applications will be reviewed on a rolling basis until the position is filled. 
 The anticipated start date will be mutually agreed upon with the successful candidate and is expected to be no later than April 1, 2027.
 
