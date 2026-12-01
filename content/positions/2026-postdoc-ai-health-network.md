@@ -55,7 +55,7 @@ The PI will support the applicant with the application.
 
 ### Application procedure
 
-Application link: __TBA__. The link will be posted here before review begins on January 1st 2027.
+Application link: [JR26835](https://ubc.wd10.myworkdayjobs.com/ubcfacultyjobs/job/UBC-Vancouver-Campus---Vancouver-BC-Canada/Postdoctoral-Research-Fellow_JR26835). The link will be posted here before review begins on January 1st 2027.
 
 An application package should include: 
 
@@ -64,7 +64,7 @@ An application package should include:
 - A link to a GitHub profile or code sample;
 - Contact information for 3 referees
 
-Applications must be submitted by December 31, 2026. Applications will be reviewed on a rolling basis until the position is filled. 
+Applications must be submitted by December 30, 2026. Applications will be reviewed on a rolling basis until the position is filled. 
 The anticipated start date will be mutually agreed upon with the successful candidate and is expected to be no later than April 1, 2027.
 
 If you have any questions, please send to haoting.wang@ubc.ca with title "Postdoctoral Research Fellow - UBC AI and Health Network program". 
