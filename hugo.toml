@@ -17,6 +17,9 @@ title = "CODA Lab"
 # enable emoji processing in Markdown (valid only for pure markdown content)
 enableEmoji = true
 
+[services.googleAnalytics]
+    ID = "G-6SJZW39F4X"
+
 # Theme-specific variables `.Site.Params.myParamName`
 [params]
 
